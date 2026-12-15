@@ -30,7 +30,7 @@ window.DEFAULT_QUESTIONS = [
     options: [
       "Xe máy và ô tô.",
       "Tàu hỏa và xe buýt.",
-      "Đoàn lạc đà và thuyền buồm.",
+      "Lạc đà.",
       "Xe máy và xe đạp."
     ],
     correctIndex: 2,
